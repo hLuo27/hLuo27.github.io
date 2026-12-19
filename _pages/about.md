@@ -9,13 +9,13 @@ redirect_from:
 ---
 
 - Professional Background: AI/Data Science in M&A and Equity Capital Markets
-- Research Interests: Data-Driven Decision-Making in Digital Markets, Strategy, and Platforms
+- Research Interests: Human-AI Complementarity in Education, Sports, and Finance
 
 ## Publications
 
-**Understanding Team Attributes through Fan Reactions: A Novel Framework for Engagement and Sentiment in NHL Communities Using Large-Scale Reddit Data**
+**A novel framework for engagement and sentiment in National Hockey League communities using large-scale Reddit data**
 
-**Luo, H.** and Glazer, A.K. *Under Review.*
+**Luo, H.** and Glazer, A.K. *Journal of the Royal Statistical Society Series A: Statistics in Society.* 2026. [[pdf]](https://doi.org/10.1093/jrsssa/qnag140)
 
 **Improving NHL draft outcome predictions using scouting reports**
 
@@ -39,6 +39,10 @@ Glazer, A.K., **Luo, H.**, et al. *ScienceOpen Research.* 2023. DOI: 10.14293/S2
   - Data Science Intern (June 2018-October 2018)
 
 ## Education
+
+**Erasmus Research Institute of Management** (In Progress)
+- PhD Management. *Part-time studies while working full-time.*
+- Advisor: Otto Koppius
 
 **University of Texas at Austin** (May 2025)
 
